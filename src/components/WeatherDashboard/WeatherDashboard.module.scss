@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Aleo:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+.container {
+  display: flex;
+  font-family: 'Inter', serif;
+  justify-content: center;
+  margin: auto;
+}
+
+.interface{
+  background-image: linear-gradient(45deg, #48355b 0%, #91bef3 100%);
+  color: #fff;;
+  width: 1440px;
+  height: 100%;
+  padding: 66px;
+  justify-content: space-between;
+  position: relative;
+
+  
+
+  .icon{
+    img{
+      width: 188px;
+      height: 146px;
+    }
+  }
+  h1{
+    font-weight: 100;
+    font-size: 164px;
+    line-height: 120%;
+    color: #fff;
+    margin-bottom: 40px;
+    position: relative;
+    
+
+    span{
+      font-weight: 400;
+      font-size: 32px;
+      line-height: 120%;
+      letter-spacing: -0.05em;
+      color: #fff;
+      position: absolute;
+      top: 0.5px;
+      margin-left: 11px;
+    }
+  }
+
+  .date{
+    p{
+      font-weight: 300;
+      font-size: 36px;
+      line-height: 120%;
+      color: #fff;
+      margin-bottom: 30px;
+    }
+
+    .time-info{
+      display: flex;
+      
+      .day{
+        font-weight: 300;
+        font-size: 24px;
+        line-height: 120%;
+        color: #fff;
+        margin-right: 25px;
+        border-right: 2px solid white;
+        padding-right: 25px;
+      }
+      .time{
+        font-weight: 300;
+        font-size: 24px;
+        line-height: 120%;
+        color: #fff;
+        margin-right: 30px;
+      }
+    }
+  }
+
+  .detailedInfo{
+    display: flex;
+    margin-bottom: 80px;
+
+    .Wind{
+      display: flex;
+      border-right: 1px solid white;
+      padding-right: 27px;
+      margin-right: 27px;
+
+      img{
+        margin-right: 11px;
+        width: 19px;
+        height: 16px;
+      }
+      p{
+        margin-right: 21px;
+      }
+    }
+
+    .Hum{
+      display: flex;
+      border-right: 1px solid white;
+      padding-right: 27px;
+      margin-right: 27px;
+
+      img{
+        margin-right: 11px;
+        width: 18px;
+        height: 21px;
+      }
+      p{
+        margin-right: 21px;
+      }
+    }
+
+    .Rain{
+      display: flex;
+
+      img{
+        margin-right: 11px;
+        width: 23px;
+        height: 14px;
+      }
+      p{
+        margin-right: 21px;
+      }
+    }
+  }
+  
+
+
+  .daysBlocks{
+    display: flex;
+    width: 100%; 
+    max-width: 680px;
+    margin-right: auto; 
+    overflow: hidden; 
+    
+    .sliderbtn{ 
+      img{
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+    }
+    .dayBlock{}
+  }
+
+
+
+  .rightSide{
+    width: 576px;
+    height: 100%;
+    border: none;
+    backdrop-filter: blur(42px);
+    box-shadow: inset -5px -5px 250px 0 rgba(255, 255, 255, 0.3);
+    background-color: radial-gradient(rgba(255, 255, 255, 0.122) 0%, rgba(217, 31, 31, ) 100%);
+    background-color: transparent;
+    position: absolute;
+    right: 0;
+    top: 0;
+    
+
+    .CitySelector{
+    padding: 50px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 77px;
+
+      img{
+        margin-right: 31px;
+        width: 35px;
+        height: 35px;
+      }
+      input{
+        border: none;
+        background-color: transparent;
+        color: #fff;
+        outline: none;
+        font-weight: 300;
+        font-size: 32px;
+        line-height: 120%;
+        height: 50px;
+        width: 280px;
+        margin-right: 80px;
+      }
+      input::placeholder{
+        color: #fff;
+        font-family: 'Inter', serif;
+      }
+      button{
+        border-radius: 20px;
+        width: 58px;
+        height: 59px;     
+        border: none;
+        background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0.4) 100%);
+        background-color: transparent;
+
+        img{
+          margin: auto;
+        }
+      }
+    }
+
+
+    .timePhazes{
+        display: flex;
+        justify-content: space-evenly;
+        position: relative;
+        p{
+          font-weight: 300;
+          font-size: 28px;
+          line-height: 120%;
+          color: #fff;
+          position: relative;
+        }
+        p.gh{
+          bottom: 60px;
+        }
+
+
+        .Sunrise{
+          border: none;
+          background: rgba(255, 255, 255, 0.26);
+          border-radius: 100px;
+          padding: 14px;
+          width: 105px;
+          height: 210px;
+          position: absolute;
+          left: 55px;
+          top: 55px;
+          
+     
+            p{
+              font-weight: 400;
+              font-size: 28px;
+          
+              color: #fff;
+              margin-bottom: 16px;
+              text-align: center;
+            }     
+            p.graytext{
+              font-weight: 400;
+              font-size: 22px;
+              color: #ebebeb;
+              text-align: center;
+            }
+        }
+
+        .GoldenHour{
+          border: none;
+          background: rgba(255, 255, 255, 0.26);
+          border-radius: 100px;
+          width: 130px;
+          height: 245px;
+          position: absolute;
+          padding: 10px;
+
+          p{
+            font-weight: 400;
+            font-size: 29px;
+            text-align: right;
+            color: #fff;
+            text-align: center;
+            margin-bottom: 16px;
+
+            span{
+              font-size: 18px;
+            }
+          }
+
+          p.graytext{
+            font-weight: 400;
+            font-size: 24px;
+            color: #ebebeb;
+            text-align: center;
+
+            span{
+              font-size: 18px;
+            }
+          }
+        }
+
+        .Sunset{
+          align-items: center;
+          border: none;
+          background: rgba(255, 255, 255, 0.26);
+          border-radius: 100px;
+          padding: 18px;
+          width: 105px;
+          height: 210px;
+          position: absolute;
+          right: 50px;
+          top: 55px;
+        
+
+          p{
+            font-weight: 400;
+            font-size: 28px;
+            color: #fff;
+            text-align: center;
+            margin-bottom: 16px;
+           }     
+           p.graytext{
+             font-weight: 400;
+             font-size: 22px;
+             color: #ebebeb;
+             text-align: center;
+           }
+        }
+      }
+
+
+  }
+}
+
+  
+
+

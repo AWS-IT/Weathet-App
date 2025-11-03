@@ -1,0 +1,70 @@
+.weather-slider {
+  width: calc(100% + 80px);
+  max-width: 100%;
+  margin: auto;
+  padding: 20px 0;
+  overflow: hidden;
+}
+.weather-slider .swiper {
+  width: 100px;
+}
+.weather-slider .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.weather-card {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+  text-align: center;
+  border-radius: 11px;
+  width: 110px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+.weather-card:hover {
+  transform: scale(1.1);
+}
+.weather-card .temp {
+  font-weight: 600;
+  font-size: 22px;
+  color: #fff;
+  margin-bottom: 8px;
+}
+.weather-card img {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 8px;
+}
+.weather-card .day {
+  font-size: 16px;
+  color: #fff;
+  font-weight: 400;
+}
+
+:global .swiper-button-prev,
+:global .swiper-button-next {
+  color: #ffffff;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  transition: background-color 0.3s;
+}
+:global .swiper-button-prev::after,
+:global .swiper-button-next::after {
+  font-size: 18px;
+}
+:global .swiper-button-prev:hover,
+:global .swiper-button-next:hover {
+  background-color: rgba(0, 0, 0, 0.5);
+}/*# sourceMappingURL=slider.module.css.map */

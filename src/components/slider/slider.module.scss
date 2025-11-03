@@ -1,0 +1,84 @@
+.weather-slider {
+    width: calc(100% + 80px);
+    max-width: 100%;
+    margin: auto;
+    padding: 20px 0;
+    overflow: hidden;
+    
+    .swiper {
+        width: 100px;
+    }
+
+    .swiper-slide {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+.weather-card {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    text-align: center;
+    border-radius: 11px;
+    width: 110px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+    
+    &:hover {
+        transform: scale(1.1);
+    }
+
+    .temp {
+        font-weight: 600;
+        font-size: 22px;
+        color: #fff;
+        margin-bottom: 8px;
+    }
+
+    img {
+        width: 50px;
+        height: 50px;
+        margin-bottom: 8px;
+    }
+
+    .day {
+        font-size: 16px;
+        color: #fff;
+        font-weight: 400;
+    }
+
+    
+}
+
+
+// Стили навигационных кнопок Swiper
+
+:global {
+    .swiper-button-prev,
+    .swiper-button-next {
+      color: #ffffff;
+      background-color: rgba(0, 0, 0, 0.3);
+      border-radius: 50%;
+      width: 36px;
+      height: 36px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 10;
+      transition: background-color 0.3s;
+  
+      &::after {
+        font-size: 18px;
+      }
+  
+      &:hover {
+        background-color: rgba(0, 0, 0, 0.5);
+      }
+    }
+  }
+  
